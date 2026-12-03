@@ -1,0 +1,25 @@
+{
+  "name": "granola-claude-skills",
+  "owner": {
+    "name": "Pietro Montaldo",
+    "url": "https://www.notlinear.ai"
+  },
+  "metadata": {
+    "description": "Claude skills that turn your Granola call notes into real work: your own voice skill (voice-miner), follow-up emails after every call, proposals, an objection bank, tasks on your board and deals in your CRM.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "voice-miner",
+      "source": "./plugins/voice-miner",
+      "description": "Learn your real voice from your sent emails and your Granola call transcripts, filter out anything AI-written, and build a personal skill that writes emails, follow-ups and LinkedIn posts that sound like you.",
+      "version": "1.2.0"
+    },
+    {
+      "name": "granola-call-skills",
+      "source": "./plugins/granola-call-skills",
+      "description": "Five starter skills that read your Granola calls: follow-up email after every call, proposal from a first call, objection bank, tasks on your board, deals in your CRM. Each one learns your setup on the first run.",
+      "version": "1.0.0"
+    }
+  ]
+}

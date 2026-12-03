@@ -1,0 +1,10 @@
+{
+  "name": "granola-call-skills",
+  "displayName": "Granola Call Skills",
+  "version": "1.0.0",
+  "description": "Five starter skills that read your Granola calls: follow-up email after every call, proposal from a first call, objection bank, tasks on your board, deals in your CRM. Each one learns your setup on the first run and writes in your voice when you have a voice skill.",
+  "author": { "name": "Pietro Montaldo", "url": "https://www.notlinear.ai" },
+  "homepage": "https://github.com/pietro-montaldo/granola-claude-skills",
+  "license": "MIT",
+  "keywords": ["granola", "meetings", "follow-up", "proposal", "objections", "crm", "tasks"]
+}
